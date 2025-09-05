@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart | Foodie</title>
+  <link rel="stylesheet" href="CSS/cart.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo-area">
+      <img src="images/foodie-logo.png" alt="Foodie Logo" class="logo">
+      <span class="brand">FOODIE</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Restaurants</a>
+      <a href="cart.html" class="active">Cart</a>
+      <!-- Static Profile button -->
+      <a href="profile.html" id="profileLink">Profile</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Your Cart</h1>
+    <div id="emptyCart" class="empty-cart" style="display:none;">
+      <img src="images/empty-cart.png" alt="Empty Cart" />
+      <p>Your cart looks empty. Go <a href="index.html">add some food!</a></p>
+    </div>
+
+    <table id="cartTable">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Restaurant</th>
+          <th>Qty</th>
+          <th>Price</th>
+          <th>Remove</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="total" id="cartTotal"></div>
+
+    <div class="cart-actions">
+      <a href="index.html" class="btn">← Continue Shopping</a>
+      <a href="checkout.html" id="checkoutBtn" class="btn primary">Proceed to Checkout</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <span>© 2025 FOODIE</span>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="JS/cart.js"></script>
+</body>
+</html>

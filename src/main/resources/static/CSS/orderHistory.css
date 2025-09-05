@@ -1,0 +1,22 @@
+body { font-family: 'Roboto', Arial, sans-serif; margin:0; background: #fafafa; }
+.header { background: #fff; box-shadow: 0 2px 8px #ececec; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo-area { display: flex; align-items: center; }
+.logo { height: 39px; width: 39px; }
+.brand { font-family: 'Montserrat', sans-serif; font-size: 1.6rem; letter-spacing: 2px; margin-left: 10px; color: #fc8019; font-weight: 700; }
+.nav a { color: #222; text-decoration: none; margin: 0 18px; font-weight: 500; font-size: 1.08rem; }
+.nav a.active, .nav a:hover { color: #fc8019; }
+main { max-width: 700px; margin: 36px auto 0 auto; background: #fff; border-radius: 10px; padding: 38px 32px 60px 32px; box-shadow: 0 2px 12px #eee; min-height: 400px;}
+h1 { color: #fc8019; }
+.order-card { background: #fafafa; border: 1px solid #eee; margin-bottom: 18px; border-radius: 6px; padding: 16px;}
+.order-status { color: #388e3c; font-weight: bold;}
+.order-items { margin: 10px 0 0 0; }
+.order-items td { padding: 6px 8px; }
+.small { color: #888; font-size: 0.95em; }
+.footer { background: #222; color: #fff; padding: 22px 0 0 0; margin-top: 48px;}
+.footer-content { max-width: 900px; margin: 0 auto; padding: 0 32px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;}
+.footer-links a { color: #fc8019; text-decoration: none; margin-left: 18px; }
+@media (max-width: 800px) {
+  .header, .footer-content { flex-direction: column; align-items: flex-start; }
+  main { padding: 18px 5vw 60px 5vw;}
+  .footer-content { gap: 18px; }
+}

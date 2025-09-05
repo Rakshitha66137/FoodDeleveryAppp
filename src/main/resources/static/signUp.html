@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up | Foodie</title>
+  <link rel="stylesheet" href="CSS/signUp.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="logo-area">
+      <img src="images/foodie-logo.png" alt="Foodie Logo" class="logo">
+      <span class="brand">FOODIE</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Restaurants</a>
+      <a href="cart.html">Cart</a>
+      <a href="orderHistory.html">Orders</a>
+      <a href="signIn.html">Sign In</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Sign Up</h1>
+    <form id="signUpForm" class="signup-form">
+      <label>Name</label>
+      <input type="text" name="name" required>
+      <label>Email</label>
+      <input type="email" name="email" required>
+      <label>Password</label>
+      <input type="password" name="password" required>
+      <button type="submit" class="btn primary">Sign Up</button>
+    </form>
+    <div class="small">Already have an account? <a href="signIn.html">Sign In</a></div>
+    <div id="msg" class="msg"></div>
+  </main>
+  <footer class="footer">
+    <div class="footer-content">
+      <span>© 2025 FOODIE</span>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script src="JS/signUp.js"></script>
+</body>
+</html>

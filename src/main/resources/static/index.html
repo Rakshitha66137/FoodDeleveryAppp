@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie - Restaurants</title>
+  <link rel="stylesheet" href="CSS/restaurant.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo-area">
+      <img src="images/foodie-logo.png" alt="Foodie Logo" class="logo">
+      <span class="brand">FOODIE</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="active">Restaurants</a>
+      <a href="#">Offers</a>
+      <a href="#">Help</a>
+      <div class="profile-dropdown-container">
+        <!-- The content of this container will be managed by restaurant.js -->
+        <div id="auth-links" class="auth-links"></div>
+      </div>
+       <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="main-content">
+      <section class="user-greeting-section">
+        <h1 id="user-greeting">What's on your mind?</h1>
+      </section>
+
+      <section class="category-section">
+        <div class="carousel-container">
+          <div class="category-carousel" id="categoryCarousel"></div>
+          <button class="carousel-btn left" id="catLeft">&#8592;</button>
+          <button class="carousel-btn right" id="catRight">&#8594;</button>
+        </div>
+      </section>
+
+      <section class="restaurants-section">
+        <div class="search-bar-container">
+          <input type="text" id="restaurantSearch" placeholder="Search for restaurants or cuisines..." />
+        </div>
+        <h2>Popular restaurants near you</h2>
+        <div id="restaurantList" class="restaurant-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <div class="footer-logo-brand">
+          <img src="images/foodie-logo.png" alt="Foodie Logo" class="footer-logo">
+          <span class="footer-brand">FOODIE</span>
+        </div>
+        <div class="footer-copy">© 2025 FOODIE Limited</div>
+      </div>
+      <div class="footer-right">
+        <div class="footer-links">
+          <a href="#">About Us</a>
+          <a href="#">Contact Us</a>
+        </div>
+        <div class="footer-social">
+          <span>Social Links</span>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="JS/restaurant.js"></script>
+</body>
+</html>

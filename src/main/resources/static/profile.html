@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - My Profile</title>
+    <link rel="stylesheet" href="CSS/restaurant.css">
+    <link rel="stylesheet" href="CSS/profile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-area">
+          <img src="images/foodie-logo.png" alt="Foodie Logo" class="logo">
+          <span class="brand">FOODIE</span>
+        </div>
+        <nav class="nav">
+            <a href="index.html">Restaurants</a>
+            <a href="#">Offers</a>
+            <a href="#">Help</a>
+            <div class="profile-dropdown-container">
+                <span class="user-name"><i class="fas fa-user-circle"></i> Profile</span>
+                <div id="profile-dropdown" class="profile-dropdown">
+                    <a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a>
+                    <a href="orderHistory.html"><i class="fas fa-history"></i> Orders</a>
+                    <a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a>
+                    <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="profile-main">
+        <div class="profile-container">
+            <aside class="profile-sidebar">
+                <div class="profile-header">
+                    <i class="fas fa-user-circle profile-avatar"></i>
+                    <h2 id="profile-user-name">Foodie User</h2>
+                    <p id="profile-user-email">foodie.user@example.com</p>
+                </div>
+                <nav class="sidebar-nav">
+                    <a href="#profile-section" class="active"><i class="fas fa-user-cog"></i> Profile</a>
+                    <a href="#orders-section"><i class="fas fa-history"></i> Orders</a>
+                    <a href="#cart-section"><i class="fas fa-shopping-cart"></i> Cart</a>
+                    <a href="#settings-section"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#about-section"><i class="fas fa-info-circle"></i> About Us</a>
+                    <a href="#" id="sidebar-logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </nav>
+            </aside>
+            <section class="profile-content">
+                <div id="profile-section" class="profile-section active-section">
+                    <h3>My Profile</h3>
+                    <div class="profile-info-grid">
+                        <div class="info-card">
+                            <h4>Name</h4>
+                            <p id="info-name">Foodie User</p>
+                        </div>
+                        <div class="info-card">
+                            <h4>Email</h4>
+                            <p id="info-email">foodie.user@example.com</p>
+                        </div>
+                        <div class="info-card">
+                            <h4>Phone</h4>
+                            <p>+91 9876543210</p>
+                        </div>
+                        <div class="info-card">
+                            <h4>Address</h4>
+                            <p>123 Foodie Lane, Bengaluru, India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="orders-section" class="profile-section">
+                    <h3>My Orders</h3>
+                    <p>No order history found.</p>
+                </div>
+
+                <div id="cart-section" class="profile-section">
+                    <h3>My Cart</h3>
+                    <p>Your cart is empty.</p>
+                </div>
+
+                <div id="settings-section" class="profile-section">
+                    <h3>Settings</h3>
+                    <p>Account settings will appear here.</p>
+                </div>
+
+                <div id="about-section" class="profile-section">
+                    <h3>About Us</h3>
+                    <p>Foodie is a platform dedicated to bringing you the best food from local restaurants to your doorstep. Our mission is to connect you with a variety of cuisines and delightful dining experiences. We are passionate about food and committed to providing a seamless and enjoyable service.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="JS/profile.js"></script>
+</body>
+</html>

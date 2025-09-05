@@ -1,0 +1,424 @@
+/* General Styling for Menu Page */
+body { 
+  font-family: 'Roboto', Arial, sans-serif; 
+  background: #fafafa; 
+  margin:0;
+}
+
+.header { 
+  background: #fff; 
+  box-shadow: 0 2px 8px #ececec; 
+  padding: 0 40px; 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  height: 64px; 
+}
+
+.logo-area { 
+  display: flex; 
+  align-items: center; 
+}
+
+.logo { 
+  height: 39px; 
+  width: 39px; 
+}
+
+.brand { 
+  font-family: 'Montserrat', sans-serif; 
+  font-size: 1.6rem; 
+  letter-spacing: 2px; 
+  margin-left: 10px; 
+  color: #fc8019; 
+  font-weight: 700; 
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem; /* Use gap for spacing between nav items */
+}
+
+.nav a, .nav span { 
+  color: #222; 
+  text-decoration: none; 
+  font-weight: 500; 
+  font-size: 1.08rem; 
+  display: flex; /* Makes icons and text align nicely */
+  align-items: center;
+  gap: 5px; /* Spacing between icon and text */
+}
+
+.nav a.active, .nav a:hover, .nav span:hover { 
+  color: #fc8019; 
+}
+
+.profile-dropdown-container {
+    position: relative;
+}
+
+.profile-dropdown-container .user-name {
+    cursor: pointer;
+}
+
+.profile-dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.profile-dropdown a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-dropdown a:hover {
+    background-color: #f1f1f1;
+}
+
+/* Show the dropdown menu on hover */
+.profile-dropdown-container:hover .profile-dropdown {
+    display: block;
+}
+
+/* Restaurant Details Banner */
+.restaurant-details-banner {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.restaurant-main-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.restaurant-info-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0));
+  padding: 20px 5%;
+  color: #fff;
+}
+
+.restaurant-info-overlay h1 {
+  color: #fff;
+  margin: 0 0 10px;
+  font-size: 2.5rem;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.meta-info-container {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.meta-info-card {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.meta-info-card .rating-icon { color: #48c479; }
+.meta-info-card .delivery-icon { color: #fc8019; }
+.meta-info-card .cost-icon { color: #fff; }
+.meta-info-card .separator { color: #ccc; }
+
+.main-content-wrapper {
+  max-width: 900px; 
+  margin: -50px auto 0 auto;
+  background: #fff; 
+  border-radius: 10px; 
+  padding: 38px 32px 60px 32px; 
+  box-shadow: 0 2px 12px #eee;
+  position: relative;
+  z-index: 10;
+}
+
+.loading-state, .error-state {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #888;
+  margin-top: 50px;
+}
+
+.error-state {
+  color: #d32f2f;
+}
+
+.menu-list { 
+  display: flex; 
+  flex-direction: column;
+  gap: 28px; 
+}
+
+.menu-card { 
+  background: #fff; 
+  border: 1px solid #eee; 
+  border-radius: 12px; 
+  box-shadow: 0 2px 6px #eee; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px;
+}
+
+.menu-card .item-details {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.menu-card img { 
+  width: 120px; 
+  height: 100px; 
+  object-fit: cover; 
+  border-radius: 8px; 
+}
+
+.menu-card .info { 
+  flex-grow: 1;
+}
+
+.menu-card h2 { 
+  margin: 0 0 4px 0; 
+  font-size: 1.2em; 
+  font-family: 'Montserrat', sans-serif; 
+}
+
+.menu-card p { 
+  margin: 0; 
+  color: #666; 
+  font-size: 0.9em; 
+}
+
+.menu-card .price {
+  font-weight: 700;
+  font-size: 1.1em;
+  color: #333;
+  margin-top: 8px;
+}
+
+.menu-card .ratings {
+    color: #48c479;
+    font-size: 0.9em;
+    font-weight: 500;
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.menu-card .ratings .rating-icon {
+    font-size: 0.8em;
+}
+
+.menu-card .add-item-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90px;
+    height: 35px;
+    border: 1px solid #fc8019;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.menu-card .add-item-container button {
+    background: transparent;
+    border: none;
+    color: #fc8019;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0 10px;
+}
+
+.menu-card .add-item-container .item-count {
+    color: #333;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.menu-card .add-btn { 
+  background: #fc8019; 
+  color: #fff; 
+  border: none; 
+  border-radius: 4px; 
+  padding: 6px 14px; 
+  cursor: pointer; 
+  font-weight: 700;
+  align-self: flex-end;
+}
+
+.menu-card .add-btn:hover:not(.disabled-btn) { 
+  background: #c25b03; 
+}
+
+.menu-card .disabled-btn {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* New message box for added item */
+.added-item-message-box {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #388e3c;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: none; /* Hidden by default */
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    z-index: 1000;
+    animation: fadeIn 0.5s;
+}
+
+.added-item-message-box.visible {
+    display: flex;
+    animation: fadeInOut 5s forwards;
+}
+
+.added-item-message-box #added-item-text {
+    font-weight: 500;
+}
+
+.added-item-message-box .view-cart-btn {
+    background-color: #fff;
+    color: #388e3c;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.added-item-message-box .view-cart-btn:hover {
+    background-color: #f0f0f0;
+}
+
+@keyframes fadeInOut {
+    0% { opacity: 0; transform: translateY(20px) translateX(-50%); }
+    10% { opacity: 1; transform: translateY(0) translateX(-50%); }
+    90% { opacity: 1; transform: translateY(0) translateX(-50%); }
+    100% { opacity: 0; transform: translateY(20px) translateX(-50%); }
+}
+
+/* Custom Message Box Styles (if needed) */
+.message-box {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    display: none; /* Hidden by default */
+    text-align: center;
+}
+
+.message-content {
+    position: relative;
+}
+
+.message-box p {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.message-close-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #888;
+}
+
+/* Footer Styling (Updated to match home page) */
+.footer { 
+  background-color: #222;
+  color: #fff;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.footer-content { 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-content span {
+  font-size: 1rem;
+}
+
+.footer-links a { 
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #fc8019;
+}
+
+@media (max-width: 800px) {
+  .header, .footer-content { 
+    flex-direction: column; 
+    align-items: flex-start; 
+  }
+  
+  .main-content-wrapper { 
+    padding: 18px 5vw 60px 5vw;
+  }
+  
+  .footer-content { 
+    gap: 18px; 
+  }
+
+  .menu-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-card {
+    width: 100%;
+  }
+
+  .menu-card img {
+    width: 100%;
+    height: auto;
+  }
+}
